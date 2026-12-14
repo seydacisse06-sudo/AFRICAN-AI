@@ -1,1 +1,75 @@
 
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AFRICAN-AI</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #101827;
+  color: white;
+  text-align: center;
+}
+header {
+  background: #087f5b;
+  padding: 25px;
+  font-size: 25px;
+  font-weight: bold;
+}
+main { padding: 25px; }
+select, input, button {
+  padding: 14px;
+  margin: 8px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+}
+input { width: 85%; }
+button {
+  background: #087f5b;
+  color: white;
+}
+#answer {
+  background: #202c3d;
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+</style>
+</head>
+<body>
+<header>🌍 AFRICAN-AI</header>
+<main>
+<h2>Bienvenue sur AFRICAN-AI</h2>
+<p>L'intelligence artificielle africaine.</p>
+
+<select id="language">
+<option value="fr">Français</option>
+<option value="wo">Wolof</option>
+</select>
+
+<h3 id="question">Pose ta question</h3>
+<input id="message" placeholder="Écris ton message...">
+<br>
+<button onclick="sendMessage()">Envoyer</button>
+
+<div id="answer">Ta réponse apparaîtra ici.</div>
+</main>
+
+<script>
+function sendMessage() {
+  const msg = document.getElementById("message").value;
+  const lang = document.getElementById("language").value;
+  if (!msg.trim()) return;
+
+  document.getElementById("answer").innerText =
+    "Merci pour ta question : " + msg +
+    "\n\nAFRICAN-AI sera bientôt connecté à une véritable IA.";
+}
+</script>
+</body>
+</html>
+
